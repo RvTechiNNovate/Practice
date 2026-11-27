@@ -1,3 +1,11 @@
 gen_ai_practice/langchain_p/.env
 python_practice/fast_api_p/data.db
 python_practice/fast_api_p/sqlalchemy_example.db
+gen_ai_practice/.DS_Store
+.gitignore
+python_practice/celery_proj/app/__pycache__/celery_app.cpython-312.pyc
+python_practice/celery_proj/app/__pycache__/main.cpython-312.pyc
+python_practice/celery_proj/app/__pycache__/tasks.cpython-312.pyc
+python_practice/fast_api_p/.DS_Store
+/Users/riteshvishwakarma/Data/Learning/Practice/python_practice/fast_api_p/__pycache__
+.DS_Store

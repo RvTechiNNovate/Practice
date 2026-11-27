@@ -42,7 +42,7 @@ print(result)
 print("---------------------------------")
 print(result["structured_response"])
 
-import uuid
+import uuid₹Y
 my_uuid = uuid.uuid4()
 print(my_uuid)
 config = {"configurable": {"thread_id": str(my_uuid)}}
